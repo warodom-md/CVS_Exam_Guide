@@ -1,0 +1,19 @@
+CVS Examination Guide
+Copyright (c) 2026 Warodom Phaenthong, M.D.
+
+The app's source code, layout and simulated-auscultation engine are licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+The full licence text is in the LICENSE file and at
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+No warranty. The app is an educational and bedside reference aid for medical students, residents and
+healthcare professionals. It does not replace clinical judgement, local protocols or the source texts.
+
+The heart sounds and murmurs are synthesised in the browser (Web Audio). They are teaching simulations of
+timing, pitch and shape, not recordings of real patients.
+
+Not covered by this licence: the clinical content summarises standard cardiology and physical-examination
+references listed in the app's Refs tab. That content belongs to its authors and publishers.
+
+Fonts (IBM Plex Sans, IBM Plex Sans Thai) are loaded from Google Fonts at runtime and are licensed under
+the SIL Open Font License 1.1 by IBM.
